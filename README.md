@@ -319,19 +319,6 @@ CMD ["npm", "start"]
 - [ ] Export/Import cards
 - [ ] Quiz mode
 
-## 🤝 Contributing
-
-Contributions are welcome! Please:
-
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Open a Pull Request
-
-## 📄 License
-
-MIT License - feel free to use in personal or commercial projects
 
 ## 💬 Support
 
@@ -346,8 +333,5 @@ For issues, questions, or suggestions:
 - UI inspiration from modern learning platforms
 - Built with modern React and Next.js best practices
 
----
 
-**Happy Learning!** 🎓✨
 
-Made with ❤️ for students everywhere.
